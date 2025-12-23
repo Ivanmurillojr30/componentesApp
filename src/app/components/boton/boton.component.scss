@@ -1,0 +1,73 @@
+/* Tarjeta elegante */
+
+ion-card {
+    border-radius: 24px;
+    background: linear-gradient(145deg, #1c1f26, #2a2f3a);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.55);
+    border: 1px solid rgba(230, 194, 122, 0.25);
+}
+
+
+/* Título */
+
+ion-card-title {
+    color: #e6c27a;
+    /* Dorado sofisticado */
+    font-size: 1.35rem;
+    font-weight: 600;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+
+/* Contenido */
+
+ion-card-content {
+    padding: 28px;
+}
+
+
+/* Botones base */
+
+ion-button {
+    margin-top: 14px;
+    height: 48px;
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.6px;
+    border-radius: 14px;
+    --box-shadow: none;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+
+/* Hover elegante */
+
+ion-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.65);
+}
+
+
+/* Botón principal */
+
+ion-button[color="primary"] {
+    --background: linear-gradient(135deg, #e6c27a, #c9a24d);
+    --color: #1c1f26;
+}
+
+
+/* Botón éxito */
+
+ion-button[color="success"] {
+    --background: linear-gradient(135deg, #3f5efb, #6a82fb);
+    --color: #ffffff;
+}
+
+
+/* Botón peligro */
+
+ion-button[color="danger"] {
+    --background: linear-gradient(135deg, #b31217, #e52d27);
+    --color: #ffffff;
+}
